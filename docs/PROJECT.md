@@ -27,4 +27,4 @@
 
 - Daily 10 is a separate Android product at `dist/daily10/index.html`, linked from the main navigation, outside the arcade catalog. Privacy: `dist/daily10/privacy.html`, copied from the Android project. No browser app; download URLs pending. Reuse its existing wordmark; update the policy when app data handling changes.
 
-- Daily 10 account/data deletion request page: `/daily10/delete-account.html`. Supplied final-release copy uses a mailto request; no backend deletion is implemented by this site. Existing privacy policy still describes the current local-only build and needs final-release revision before Android launch.
+- Daily 10 account/data deletion request page: `/daily10/delete-account.html`. Supplied final-release copy uses a mailto request; no backend deletion is implemented by this site. Privacy policy now uses the supplied final-release copy; verify it against finished SDK/data flows before Android launch.
