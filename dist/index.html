@@ -114,16 +114,14 @@
     .cabinet.scarlet { background: linear-gradient(145deg, #4a171b, #150908); }
     .cabinet.bones { background: linear-gradient(145deg, #352530, #100b11); }
     @font-face { font-family: "Ember Pact Display"; src: url("assets/ember-pact-grenze.woff2") format("woff2"); font-weight: 900; font-display: swap; }
-    .cabinet.ember-pact { background: radial-gradient(ellipse at 50% 30%, #12404170, #071f25cd 60%, #04141bf7), linear-gradient(#001c29ad, #051b26a1), #071f25; }
-    .ember-pact .ember-lockup { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; width: 100%; }
-    .ember-pact .game-art .ember-crest { width: min(80%, 198px); height: auto; max-height: 92px; object-fit: contain; filter: drop-shadow(0 6px 4px #0009) drop-shadow(0 0 20px #e5943840); }
-    .ember-pact .ember-wordmark { font: 900 40px/.82 "Ember Pact Display", Georgia, serif; text-transform: uppercase; text-align: center; letter-spacing: .025em; color: #ffecad; -webkit-text-stroke: .4px #ffedab; paint-order: stroke fill; text-shadow: 0 1px #ffde81, 0 2px #c47c2d, 0 3px #7a3e17, 0 4px #361c13, 0 6px 8px #030a12aa; }
-    .ember-pact .ember-wordmark span { display: block; letter-spacing: .1em; padding-left: .1em; color: #ffcb69; -webkit-text-stroke-color: #ffdb81; }
-    .ember-pact .orb { background: radial-gradient(circle, #e5943824, transparent 68%); }
+    .cabinet.ember-pact { background: linear-gradient(145deg, #18383a, #07141b); }
+    .ember-pact .game-lockup .ember-crest { width: 150px; max-width: 49%; height: auto; max-height: 100px; object-fit: contain; }
+    .ember-pact .ember-wordmark { font: 900 clamp(1.6rem, 2.7vw, 2.125rem)/.86 "Ember Pact Display", Georgia, serif; text-transform: uppercase; text-align: left; letter-spacing: .025em; color: #ffecad; -webkit-text-stroke: .4px #ffedab; paint-order: stroke fill; text-shadow: 0 1px #ffde81, 0 2px #c47c2d, 0 3px #7a3e17, 0 4px #361c13, 0 6px 8px #030a12aa; }
+    .ember-pact .ember-wordmark span { display: block; letter-spacing: .1em; color: #ffcb69; -webkit-text-stroke-color: #ffdb81; }
+    .ember-pact .orb { background: radial-gradient(circle at 40% 35%, #ffdf9a, #d77c32 24%, transparent 68%); }
     @media (max-width: 480px) {
-      .ember-pact .game-art .ember-crest { max-height: 72px; width: min(80%, 154px); }
-      .ember-pact .ember-wordmark { font-size: 34px; }
-      .ember-pact .ember-lockup { gap: 5px; }
+      .ember-pact .game-lockup .ember-crest { width: 132px; max-height: 86px; }
+      .ember-pact .ember-wordmark { font-size: 1.8rem; }
     }
     .cabinet.skull-king { background: linear-gradient(145deg, #32171a, #0e0808); }
     .skull-king .game-art img { width: min(90%, 280px); height: auto; object-fit: contain; }
@@ -367,12 +365,12 @@
 
         <article class="cabinet ember-pact" id="ember-pact" data-category="duel">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">1–2 players</span></div>
-          <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="ember-lockup"><img class="ember-crest" src="assets/ember-pact-crest.webp" width="768" height="360" alt="Ember Pact red-and-blue winged crest"><span class="ember-wordmark" aria-hidden="true">Ember<span>Pact</span></span></div></div>
+          <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="game-lockup"><img class="ember-crest" src="assets/ember-pact-crest.webp" width="768" height="360" alt="Ember Pact red-and-blue winged crest"><span class="game-wordmark ember-wordmark" aria-hidden="true">Ember<span>Pact</span></span></div></div>
           <div class="game-info">
             <span class="class-tag">Duel</span> <span class="class-tag">Dice strategy</span>
             <h3 class="game-title">Ember Pact</h3>
             <p class="game-blurb">Split the dice, choose your tribute, and claim the island. Build your clan’s territory, uncover relics, and outsmart your rival.</p>
-            <div class="game-bottom"><a class="play" href="https://strategamma.github.io/Ember-Pact/">Play Ember Pact</a><span class="genre">Strategy · Solo · Shared device · Online rooms</span></div>
+            <div class="game-bottom"><a class="play" href="https://strategamma.github.io/Ember-Pact/">Play Ember Pact</a><span class="genre">Strategy · Solo, local &amp; online</span></div>
           </div>
         </article>
 
