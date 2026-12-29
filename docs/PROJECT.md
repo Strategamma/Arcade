@@ -31,4 +31,4 @@
 
 - Barrier Knights card uses the official combined logo/wordmark from `assets/barrier-knights-logo-matte-spaced.png` in its game repository.
 
-- Ember Pact: `https://strategamma.github.io/Ember-Pact/`, 1–2 player dice/territory duel with solo, shared-device and online room modes; game CI and phone-width opening verified. Physical-phone and hosted restart QA remain open.
+- Ember Pact: `https://strategamma.github.io/Ember-Pact/`, 1–2 player dice/territory duel. Card uses repository crest model, font and palette. Mobile CI/opening verified; physical-phone/restart QA pending.

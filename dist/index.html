@@ -113,9 +113,18 @@
     .cabinet.spies { background: linear-gradient(145deg, #32171a, #0e0808); }
     .cabinet.scarlet { background: linear-gradient(145deg, #4a171b, #150908); }
     .cabinet.bones { background: linear-gradient(145deg, #352530, #100b11); }
-    .cabinet.ember-pact { background: linear-gradient(145deg, #203b38, #100f0e); }
-    .ember-pact .game-art img { width: 124px; height: auto; border-radius: 24px; border: 1px solid rgba(234,201,139,.35); }
-    .ember-pact .orb { background: radial-gradient(circle at 40% 35%, #ffd2a2, #db7049 24%, transparent 68%); }
+    @font-face { font-family: "Ember Pact Display"; src: url("assets/ember-pact-grenze.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+    .cabinet.ember-pact { background: radial-gradient(ellipse at 50% 30%, #12404170, #071f25cd 60%, #04141bf7), linear-gradient(#001c29ad, #051b26a1), #071f25; }
+    .ember-pact .ember-lockup { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; width: 100%; }
+    .ember-pact .game-art .ember-crest { width: min(80%, 198px); height: auto; max-height: 92px; object-fit: contain; filter: drop-shadow(0 6px 4px #0009) drop-shadow(0 0 20px #e5943840); }
+    .ember-pact .ember-wordmark { font: 900 40px/.82 "Ember Pact Display", Georgia, serif; text-transform: uppercase; text-align: center; letter-spacing: .025em; color: #ffecad; -webkit-text-stroke: .4px #ffedab; paint-order: stroke fill; text-shadow: 0 1px #ffde81, 0 2px #c47c2d, 0 3px #7a3e17, 0 4px #361c13, 0 6px 8px #030a12aa; }
+    .ember-pact .ember-wordmark span { display: block; letter-spacing: .1em; padding-left: .1em; color: #ffcb69; -webkit-text-stroke-color: #ffdb81; }
+    .ember-pact .orb { background: radial-gradient(circle, #e5943824, transparent 68%); }
+    @media (max-width: 480px) {
+      .ember-pact .game-art .ember-crest { max-height: 72px; width: min(80%, 154px); }
+      .ember-pact .ember-wordmark { font-size: 34px; }
+      .ember-pact .ember-lockup { gap: 5px; }
+    }
     .cabinet.skull-king { background: linear-gradient(145deg, #32171a, #0e0808); }
     .skull-king .game-art img { width: min(90%, 280px); height: auto; object-fit: contain; }
     .skull-king .orb { background: radial-gradient(circle at 40% 35%, #ffd8dc, #a10e27 24%, transparent 68%); }
@@ -358,7 +367,7 @@
 
         <article class="cabinet ember-pact" id="ember-pact" data-category="duel">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">1–2 players</span></div>
-          <div class="game-art"><span class="orb" aria-hidden="true"></span><img src="assets/ember-pact.svg" width="512" height="512" alt="Ember Pact dragon emblem"></div>
+          <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="ember-lockup"><img class="ember-crest" src="assets/ember-pact-crest.webp" width="768" height="360" alt="Ember Pact red-and-blue winged crest"><span class="ember-wordmark" aria-hidden="true">Ember<span>Pact</span></span></div></div>
           <div class="game-info">
             <span class="class-tag">Duel</span> <span class="class-tag">Dice strategy</span>
             <h3 class="game-title">Ember Pact</h3>

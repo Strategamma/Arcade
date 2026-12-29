@@ -1,4 +1,4 @@
-const CACHE = 'decadence-arcade-v9';
+const CACHE = 'decadence-arcade-v10';
 const SHELL = [
   "./",
   "./index.html",
@@ -10,7 +10,8 @@ const SHELL = [
   "./assets/arcade-retro-512.png",
   "./assets/arcade-retro-maskable-512.png",
   "./assets/barrier-knights-logo-wordmark.png",
-  "./assets/ember-pact.svg",
+  "./assets/ember-pact-crest.webp",
+  "./assets/ember-pact-grenze.woff2",
   "./assets/bones-platform-logo.png",
   "./assets/heir-of-despair-wordmark.png",
   "./assets/sakura-3d.webp",
