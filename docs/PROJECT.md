@@ -30,3 +30,5 @@
 - Daily 10 account/data deletion request page: `/daily10/delete-account.html`. Supplied final-release copy uses a mailto request; no backend deletion is implemented by this site. Privacy policy now uses the supplied final-release copy; verify it against finished SDK/data flows before Android launch.
 
 - Barrier Knights card uses the official combined logo/wordmark from `assets/barrier-knights-logo-matte-spaced.png` in its game repository.
+
+- Ember Pact: `https://strategamma.github.io/Ember-Pact/`, 1–2 player dice/territory duel with solo, shared-device and online room modes; game CI and phone-width opening verified. Physical-phone and hosted restart QA remain open.
