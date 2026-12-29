@@ -1,4 +1,4 @@
-const CACHE = 'decadence-arcade-v11';
+const CACHE = 'decadence-arcade-v12';
 const SHELL = [
   "./",
   "./index.html",

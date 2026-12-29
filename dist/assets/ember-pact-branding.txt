@@ -2,4 +2,4 @@ Ember Pact arcade branding
 Source: https://github.com/Strategamma/Ember-Pact
 Crest: src/table-models.js (twin-wings model; blob 1bbc810e27e4dd41c70d843f3c1a6010b1c255b1). Rasterized from the original geometry and vertex colours with an offline physically based renderer using the camera and lighting in src/table-renderer.js (ff0392daf0d921e5277672dfd9f4205bc5aadbc4). Highlights may differ slightly from the game's WebGL output.
 Wordmark: src/lettering.css, using the exact bundled Grenze 900 Latin font at src/fonts/grenze-latin-900-normal.woff2; its SIL OFL license is included.
-Card palette: src/tabletop.css home-screen gradient and crest glow.
+Card palette: arcade-standard red gradient and circular glow, as requested.
