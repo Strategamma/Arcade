@@ -1,0 +1,27 @@
+name: Capture catalog gameplay
+on:
+  push:
+    paths: ['scripts/capture-other-previews.mjs']
+  workflow_dispatch:
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Strategamma/stackup
+          path: sources/stackup
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npm ci --prefix sources/stackup
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/capture-other-previews.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gameplay-previews
+          path: captures/
