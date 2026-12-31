@@ -1,0 +1,17 @@
+name: Verify all game previews
+on:
+  push:
+    paths: ['dist/game-preview.js', 'scripts/verify-game-previews.mjs']
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/verify-game-previews.mjs

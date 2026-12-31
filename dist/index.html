@@ -11,7 +11,7 @@
   <meta name="apple-mobile-web-app-title" content="Decadence">
   <script src="./pwa.js" defer></script>
   <link rel="stylesheet" href="./game-preview.css?v=15">
-  <script src="./game-preview.js" defer></script>
+  <script src="./game-preview.js?v=16" defer></script>
   <title>Decadence Arcade — Game Night Lives Here</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -343,7 +343,7 @@
       </div>
 
       <div class="cabinet-grid">
-        <article class="cabinet stackup" data-category="party">
+        <article class="cabinet stackup" id="stackup" data-category="party">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">2–8 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="game-lockup"><img src="assets/stackup-3d.webp" alt=""><span class="game-wordmark stackup-wordmark" aria-hidden="true">Stack<span>Up</span></span></div></div>
           <div class="game-info">
@@ -354,7 +354,7 @@
           </div>
         </article>
 
-        <article class="cabinet barrier" data-category="duel">
+        <article class="cabinet barrier" id="barrier" data-category="duel">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">1–2 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><img src="assets/barrier-knights-logo-wordmark.png" width="1942" height="809" alt="Barrier Knights logo and wordmark"></div>
           <div class="game-info">
@@ -376,7 +376,7 @@
           </div>
         </article>
 
-        <article class="cabinet sakura" data-category="duel">
+        <article class="cabinet sakura" id="sakura" data-category="duel">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">1–2 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="game-lockup"><img src="assets/sakura-3d.webp" alt=""><span class="game-wordmark sakura-wordmark" aria-hidden="true">Sakura<span>Showdown</span></span></div></div>
           <div class="game-info">
@@ -387,7 +387,7 @@
           </div>
         </article>
 
-        <article class="cabinet spies" data-category="duel">
+        <article class="cabinet spies" id="spies" data-category="duel">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">2 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="game-lockup"><img src="assets/spies-in-disguise-3d.webp" alt=""><span class="game-wordmark spies-wordmark" aria-hidden="true">Spies<span>in Disguise</span></span></div></div>
           <div class="game-info">
@@ -398,7 +398,7 @@
           </div>
         </article>
 
-        <article class="cabinet scarlet" data-category="party">
+        <article class="cabinet scarlet" id="scarlet" data-category="party">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">1–6 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><div class="game-lockup"><img src="assets/scarlet-seal.png" alt=""><span class="game-wordmark scarlet-wordmark" aria-hidden="true">Scarlet<span>Seal</span></span></div></div>
           <div class="game-info">
@@ -409,7 +409,7 @@
           </div>
         </article>
 
-        <article class="cabinet bones" data-category="party">
+        <article class="cabinet bones" id="bones" data-category="party">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">3–6 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><img src="assets/bones-platform-logo.png" alt="Bones game logo"></div>
           <div class="game-info">
@@ -431,7 +431,7 @@
           </div>
         </article>
 
-        <article class="cabinet heir" data-category="party">
+        <article class="cabinet heir" id="heir" data-category="party">
           <div class="cabinet-top"><span class="status live">Live now</span><span class="players">4–10 players</span></div>
           <div class="game-art"><span class="orb" aria-hidden="true"></span><img src="assets/heir-of-despair-wordmark.png" alt="Heir of Despair crown and dagger wordmark"></div>
           <div class="game-info">
