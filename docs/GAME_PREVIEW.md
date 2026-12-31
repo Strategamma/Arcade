@@ -1,0 +1,6 @@
+# Game preview standard
+
+Games with a complete preview record in `dist/game-preview.js` expose a Preview button and clickable card, while Play still launches directly. The shared native dialog uses a desktop two-column gallery/details layout and a phone-sized full-screen layout with a fixed play action. Close with Escape, the close button, or the backdrop; restore focus to the trigger. Screenshots have previous/next, thumbnails, swipe, alt text, captions and an enlarged view.
+
+Each preview entry uses the existing card ID, a local official logo, genre, a 40–60 word summary, verified modes, three concise how-to-play steps, and 3–5 genuine screenshots (desktop play, key mechanic, mobile play, optional result). Player count, title and play URL come from the card; include duration/difficulty only if verified. Store captures in `dist/assets/previews/<game-id>/`; use landscape desktop screenshots and native portrait mobile captures, compressed without cropping game controls. Never substitute generated artwork or mock gameplay. Add new source files to the service-worker cache and verify direct Play, keyboard access, gallery, close/focus return and phone layouts. Ember Pact is the initial pilot; expand to other games as real screenshots and details are ready.
+

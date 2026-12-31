@@ -1,8 +1,5 @@
 name: Capture authentic game preview screenshots
 on:
-  push:
-    paths:
-      - 'scripts/capture-game-preview.mjs'
   workflow_dispatch:
 permissions:
   contents: read

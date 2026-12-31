@@ -8,10 +8,7 @@ async function shot(page,name) {
   await page.waitForTimeout(900);
   const file=dir+'/'+name+'.jpg';
   await page.screenshot({path:file,type:'jpeg',quality:83,animations:'disabled'});
-  const encoded=(await fs.readFile(file)).toString('base64');
-  console.log('PREVIEW_START '+name);
-  for(let i=0;i<encoded.length;i+=4000) console.log('PREVIEW_DATA '+encoded.slice(i,i+4000));
-  console.log('PREVIEW_END '+name);
+  console.log('Captured '+file);
 }
 try {
   for(const [name,viewport] of [['desktop',{width:1280,height:720}],['mobile',{width:390,height:844}]]) {
