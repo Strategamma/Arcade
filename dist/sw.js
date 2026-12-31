@@ -1,10 +1,10 @@
-const CACHE = 'decadence-arcade-v16';
+const CACHE = 'decadence-arcade-v17';
 const SHELL = [
   "./",
   "./index.html",
   "./pwa.js",
   "./game-preview.css?v=15",
-  "./game-preview.js?v=16",
+  "./game-preview.js?v=17",
   "./assets/previews/ember-pact/desktop-split.jpg",
   "./assets/previews/ember-pact/desktop-turn.jpg",
   "./assets/previews/ember-pact/mobile-split.jpg",
@@ -27,8 +27,8 @@ const SHELL = [
   "./assets/previews/skull-king/desktop-play.jpg",
   "./assets/previews/skull-king/mobile-bid.jpg",
   "./assets/previews/skull-king/mobile-play.jpg",
-  "./assets/previews/space-case/desktop-role.jpg",
-  "./assets/previews/space-case/desktop-vote.jpg",
+  "./assets/previews/space-case/desktop-assembly.jpg",
+  "./assets/previews/space-case/desktop-orders.jpg",
   "./assets/previews/space-case/mobile-night.jpg",
   "./assets/previews/spies/desktop-play.jpg",
   "./assets/previews/spies/mobile-play.jpg",

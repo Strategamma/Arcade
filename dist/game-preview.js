@@ -108,7 +108,7 @@
       },
       {
         "src": "assets/previews/sakura/customization.jpg",
-        "caption": "The game's alternate visual settings",
+        "caption": "Designing a custom movement card",
         "label": "Customization"
       }
     ],
@@ -246,14 +246,14 @@
     ],
     "shots": [
       {
-        "src": "assets/previews/space-case/desktop-role.jpg",
-        "caption": "An example role-card view",
-        "label": "Role"
+        "src": "assets/previews/space-case/desktop-assembly.jpg",
+        "caption": "Example emergency assembly and crew board",
+        "label": "Crew board"
       },
       {
-        "src": "assets/previews/space-case/desktop-vote.jpg",
-        "caption": "The nomination screen",
-        "label": "Nominate"
+        "src": "assets/previews/space-case/desktop-orders.jpg",
+        "caption": "A player's private role information",
+        "label": "Private intel"
       },
       {
         "src": "assets/previews/space-case/mobile-night.jpg",
