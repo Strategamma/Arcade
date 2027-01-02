@@ -87,6 +87,7 @@ html:has(.game-preview[open]) { overflow:hidden; }
  .preview-head { padding:7px 18px; } .preview-scroll { padding:14px 18px 16px; column-gap:17px; }
  .preview-marquee .game-art { height:120px; } .preview-marquee .game-art img { max-height:95px; }
  .preview-details { gap:9px; } .preview-summary { font-size:.91rem; }
+ .preview-shot { max-height:clamp(180px,calc(100dvh - 345px),375px); }
  .preview-thumb img { height:55px; }
  .preview-footer { padding:9px 18px 13px; }
 }
