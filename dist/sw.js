@@ -1,9 +1,9 @@
-const CACHE = 'decadence-arcade-v18';
+const CACHE = 'decadence-arcade-v19';
 const SHELL = [
   "./",
   "./index.html",
   "./pwa.js",
-  "./game-preview.css?v=18",
+  "./game-preview.css?v=19",
   "./game-preview.js?v=18",
   "./assets/previews/ember-pact/desktop-split.jpg",
   "./assets/previews/ember-pact/desktop-turn.jpg",
