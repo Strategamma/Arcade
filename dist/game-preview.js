@@ -354,22 +354,38 @@
    ]
   }
  };
+ const teasers = {
+  "stackup": "Play a card at the same time as your rivals. Stack in descending order, dodge the skull penalties and finish with the lowest score.",
+  "barrier": "Race your knight across the board. Build walls, draw power cards and outmaneuver your rival to reach the opposite edge.",
+  "sakura": "Five movement cards. Two rival masters. Trade techniques with each move and win by capturing the master or reaching the enemy temple.",
+  "spies": "Offer two contacts—one visible, one concealed. Trick your rival into the wrong choice and build a network that lets you catch them.",
+  "scarlet": "Keep one card, play the other. Read your rivals, use character powers and survive rounds to collect enough seals.",
+  "bones": "Hide flowers and skulls, bluff your way through the bidding and reveal just enough flowers to win two challenges.",
+  "space-case": "Someone aboard is Hollow. Use secret role abilities at night, trade suspicions by day and vote before your crew is outnumbered.",
+  "heir": "Hide your house, draft powerful actions and manipulate the succession. Collect secret prestige and emerge from the court with the crown.",
+  "skull-king": "Bid your tricks, navigate pirates and sea monsters, and make your prediction come true over ten rounds.",
+  "ember-pact": "Split six dice into two piles. Your rival chooses first. Claim territory, uncover relics and build the strongest clan on the island."
+};
  const dialog = document.createElement('dialog');
  dialog.className = 'game-preview';
  dialog.id = 'game-preview';
  dialog.setAttribute('aria-labelledby','preview-title');
  dialog.innerHTML = `<div class="preview-head">
-  <img class="preview-brand" alt=""><div class="preview-heading"><p class="preview-eyebrow"></p><h2 class="preview-title" id="preview-title"></h2></div>
+  <div class="preview-arcade"><span class="brand-mark" aria-hidden="true">D</span><span>Decadence Arcade</span></div>
+  <h2 class="preview-title" id="preview-title"></h2>
   <button type="button" class="preview-close" aria-label="Close game preview">×</button>
  </div><div class="preview-scroll">
+  <div class="preview-marquee" aria-hidden="true"></div>
   <section class="preview-gallery" aria-label="Gameplay screenshots">
    <div class="preview-stage"><button type="button" class="preview-shot" aria-label="Enlarge gameplay screenshot"><img alt=""></button><button type="button" class="preview-arrow preview-prev" aria-label="Previous screenshot">‹</button><button type="button" class="preview-arrow preview-next" aria-label="Next screenshot">›</button><span class="preview-enlarge">Enlarge ↗</span></div>
    <div class="preview-caption" aria-live="polite"><span class="preview-caption-text"></span><span class="preview-count"></span></div><div class="preview-thumbs" aria-label="Choose screenshot"></div>
   </section><section class="preview-details" aria-label="Game details">
-   <dl class="preview-facts"></dl><div><h3>About the game</h3><p class="preview-summary"></p></div>
-   <div><h3>How to play</h3><ol class="preview-steps"></ol></div>
+   <dl class="preview-facts"></dl>
+   <p class="preview-summary"></p>
+   <p class="preview-modes"></p>
+   <details class="preview-rules"><summary>How to play</summary><ol class="preview-steps"></ol></details>
   </section>
- </div><div class="preview-footer"><span class="preview-footer-note"></span><a class="play preview-play" href="#">Play <span aria-hidden="true">→</span></a></div>`;
+ </div><div class="preview-footer"><a class="play coin-button preview-play" href="#"><span class="coin" aria-hidden="true">▶</span><span class="preview-play-label">Play</span><span aria-hidden="true">→</span></a></div>`;
  const lightbox = document.createElement('dialog');
  lightbox.className = 'preview-lightbox';
  lightbox.setAttribute('aria-labelledby','preview-lightbox-title');
@@ -393,16 +409,19 @@
   active=data; opener=trigger;
   const title=card.querySelector('.game-title').textContent.trim();
   const play=card.querySelector('.play');
-  $('.preview-brand').src=data.logo;
-  $('.preview-eyebrow').textContent=data.genre;
+  dialog.className='game-preview '+card.id;
+  const art=card.querySelector('.game-art')?.cloneNode(true);
+  if(art){$('.preview-marquee').replaceChildren(art);}else{const fallback=create('img');fallback.src=data.logo;fallback.alt='';$('.preview-marquee').replaceChildren(fallback);}
   $('.preview-title').textContent=title;
-  $('.preview-summary').textContent=data.summary;
-  $('.preview-footer-note').textContent=card.querySelector('.players').textContent.trim()+' · '+data.genre.split(' · ')[0];
+  $('.preview-summary').textContent=teasers[card.id]||data.summary;
+  $('.preview-modes').textContent=data.modes;
+  $('.preview-rules').open=false;
   $('.preview-play').href=play.href;
-  $('.preview-play').replaceChildren(document.createTextNode('Play '+title+' '),create('span','→'));
-  const facts=[['Players',card.querySelector('.players').textContent.trim()],['Genre',data.genre],['Play modes',data.modes],['Recommended device',data.device],['Duration',data.duration],['Difficulty',data.difficulty]].filter(([,v])=>v);
+  $('.preview-play-label').textContent='Play '+title;
+  const facts=[['Players',card.querySelector('.players').textContent.trim()],['Genre',data.genre],['Recommended device',data.device],['Duration',data.duration],['Difficulty',data.difficulty]].filter(([,v])=>v);
   $('.preview-facts').replaceChildren(...facts.map(([label,value])=>{const el=create('div',undefined,'preview-fact');el.append(create('dt',label),create('dd',value));return el;}));
   $('.preview-steps').replaceChildren(...data.steps.map(([title,description],i)=>{const step=create('li',undefined,'preview-step');const inner=create('div');inner.append(create('strong',title),create('p',description));step.append(create('span',String(i+1),'preview-step-num'),inner);return step;}));
+  $('.preview-thumbs').style.setProperty('--shot-count',data.shots.length);
   $('.preview-thumbs').replaceChildren(...data.shots.map((shot,i)=>{const b=create('button',undefined,'preview-thumb');b.type='button';b.setAttribute('aria-label','Show '+shot.label+' screenshot'); const img=create('img');img.src=shot.src;img.alt='';b.append(img,create('span',shot.label));b.addEventListener('click',()=>select(i));return b;}));
   select(0);
   lastTouch=null;suppressClick=false;
