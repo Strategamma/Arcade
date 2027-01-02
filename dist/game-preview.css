@@ -94,7 +94,8 @@ html:has(.game-preview[open]) { overflow:hidden; }
  .game-preview { width:100%; max-width:none; height:100dvh; max-height:100dvh; margin:0; border:0; border-top:3px solid var(--yellow); border-radius:0; box-shadow:none; }
  .preview-head { padding:5px 14px; } .preview-arcade { font-size:.74rem; }
  .preview-arcade .brand-mark { width:25px; height:25px; border-radius:6px; font-size:.86rem; }
- .preview-scroll { grid-template-columns:minmax(0,1fr); grid-template-areas:"brand" "screen" "info"; grid-template-rows:auto auto auto; padding:11px 12px 18px; gap:12px; }
+ .preview-scroll { grid-template-columns:minmax(0,1fr); grid-template-areas:"brand" "screen" "info"; grid-template-rows:max-content max-content max-content; align-content:start; padding:11px 12px 18px; gap:12px; }
+ .preview-marquee { min-height:102px; }
  .preview-marquee .game-art { height:100px; padding:8px; }
  .preview-marquee .game-art img { max-height:84px; }
  .preview-marquee .game-lockup img { width:73px; max-height:73px; }
